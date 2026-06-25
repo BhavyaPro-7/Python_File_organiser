@@ -1,160 +1,124 @@
-# 📂 Python File Organizer
+📂 AI File Organizer
 
-A simple yet powerful Python automation script that automatically organizes files into folders based on their file extensions.
+A Python-based file organizer that automatically sorts files into categorized folders based on their file extensions.
 
-Perfect for cleaning up messy Downloads, Desktop, or any folder with just one command.
+This project was built to strengthen my understanding of Python fundamentals, file handling, program architecture, and error handling while creating a practical automation tool.
 
----
-
-## ✨ Features
-
-- Automatically detects file types
-- Organizes files into categorized folders
-- Creates folders if they don't already exist
-- Supports multiple file formats
-- Ignores unknown file types safely
-- Fast and lightweight
-- Easy to customize
-
----
-
-## 📁 Supported Categories
-
-| File Type | Folder |
-|-----------|--------|
-| .png, .jpg, .jpeg, .jfif | Images |
-| .pdf | PDFs |
-| .mp4 | Videos |
-| .mp3 | Music |
-| .txt | Text Files |
-| .zip | Archives |
-| .exe | Installers |
-| .html | HTML |
-| .css | CSS |
-| .js | JavaScript |
-| .py | Python |
-| ...and more |
-
----
-
-## 🛠️ Technologies Used
-
-- Python 3
-- pathlib
-- shutil
-- os
-- time
-
----
-
-## 🚀 How It Works
-
-1. Select the folder you want to organize.
-2. The script scans every file.
-3. It checks each file's extension.
-4. Creates folders if necessary.
-5. Moves files into their respective categories.
-
-Example:
-
-Before:
-
-```
-Downloads/
+✨ Features
+📁 Automatically organizes files by extension
+🗂️ Creates folders automatically if they don't exist
+📄 Supports multiple file types:
+Images
+PDFs
+Videos
+Music
+Text Files
+Archives
+Installers
+HTML
+CSS
+JavaScript
+Python
+📦 Unknown file types are moved into an Others folder
+⚠️ Handles file movement errors gracefully using try / except
+📊 Displays:
+Total files moved
+Failed transfers
+Category-wise statistics
+Execution time
+🛠️ Technologies Used
+Python 3
+pathlib
+shutil
+time
+📁 Project Structure
+AI-File-Organizer/
 │
-├── image.png
-├── song.mp3
-├── notes.pdf
-├── project.py
-├── movie.mp4
-```
+├── organiser.py
+├── README.md
+└── test_folder/
+⚙️ How It Works
+Reads every file inside the selected folder.
+Detects the file extension.
+Finds the correct category.
+Creates the destination folder if necessary.
+Moves the file.
+Tracks statistics.
+Displays a summary.
+🧠 Python Concepts Practiced
 
-After:
+This project helped me learn:
 
-```
-Downloads/
-│
-├── Images/
-│   └── image.png
-│
-├── Music/
-│   └── song.mp3
-│
-├── PDFs/
-│   └── notes.pdf
-│
-├── Python/
-│   └── project.py
-│
-└── Videos/
-    └── movie.mp4
-```
+Functions
+Dictionaries
+Loops
+Conditional Statements
+File Handling
+Error Handling (try / except)
+pathlib
+shutil
+Program Architecture
+Performance Timing
+Modular Code Design
+📷 Example Output
+✅ cat.png → Images
+✅ resume.pdf → PDFs
+✅ song.mp3 → Music
 
----
+==========================
+File Organizer Complete
+==========================
 
-## ⚙️ Installation
+✅ Files Moved : 9
+❌ Failed      : 0
 
-Clone the repository
+Category Statistics
+-------------------
+Images      : 6
+PDFs        : 2
+Videos      : 1
 
-```bash
-git clone https://github.com/yourusername/python-file-organizer.git
-```
+Time Taken : 0.043 seconds
+🚀 Future Improvements
 
-Move into the project directory
+Planned features for future versions:
 
-```bash
-cd python-file-organizer
-```
+Duplicate file detection
+Rename / Skip / Overwrite options
+Folder selection using a GUI
+Desktop application using CustomTkinter
+AI-powered document categorization
+Drag & Drop support
+Configuration file for custom categories
+Progress bar
+Logging system
+Executable (.exe) build
+🎯 Why I Built This
 
-Run the script
+I built this project to move beyond basic Python syntax and learn how to design a complete application.
 
-```bash
-python main.py
-```
+Rather than writing everything in a single script, I refactored the project into multiple functions, handled exceptions gracefully, collected execution statistics, and followed a modular design approach. This project helped me understand how real-world Python programs are structured.
 
----
+📌 Current Version
 
-## 📌 Future Improvements
+Version: v2.0
 
-- [ ] GUI using Tkinter or CustomTkinter
-- [ ] Drag & Drop support
-- [ ] Duplicate file detection
-- [ ] Undo last organization
-- [ ] Custom folder rules
-- [ ] File size based organization
-- [ ] Automatic scheduled organization
-- [ ] Dark mode interface
-- [ ] Logging system
-- [ ] Recursive folder organization
+Completed
+✅ Automatic file categorization
+✅ Folder creation
+✅ File movement
+✅ Unknown file handling
+✅ Error handling
+✅ Statistics tracking
+✅ Execution time measurement
+✅ Modular function-based architecture
+Planned
+⏳ Duplicate file handling
+⏳ GUI
+⏳ AI-powered organization
+⏳ Desktop application
+👨‍💻 Author
 
----
+Bhavya Kothari
 
-## 🤝 Contributing
-
-Contributions are welcome!
-
-If you'd like to improve the project:
-
-1. Fork the repository
-2. Create a new branch
-3. Make your changes
-4. Commit your changes
-5. Open a Pull Request
-
----
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
-
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
-It helps others discover the project and motivates me to build more open-source tools.
-
----
-
-Made with ❤️ by **Bhavya Kothari**
+Learning Python by building real-world automation projects.
